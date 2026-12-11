@@ -1,0 +1,26 @@
+MEGAMP TASK - NOTES
+
+How to open the dashboard
+- Download index.html and open it in a browser (Chrome, Edge or Firefox).
+- Online previews such as Google Drive's do not run JavaScript, so there the page only shows a read-only copy of the claims. Open it in a browser to use the buttons, search and filters.
+
+What I built
+- index.html: the dashboard (15 claims, summary cards, search and status filter, stage buttons).
+- proposal.pdf: one-page backend proposal (AWS: RDS PostgreSQL, Lambda + API Gateway, S3 + CloudFront, Cognito).
+- The backend is a proposal only. I have not deployed anything to AWS.
+
+What I would add with more time
+1. Build the backend from the proposal on AWS (RDS, Lambda, Cognito) so claims are saved and shared.
+2. Real login with roles, so only managers can approve or reject.
+3. Claim history showing who changed a claim and when, with a reason for rejections.
+4. A form to raise new claims, with checks on the serial number and the warranty.
+5. Sorting, pagination, filtering by city or model, and export to Excel.
+6. Automated tests for the stage rules.
+
+Edge cases handled in the page
+- Search works with capital letters and shows a message when nothing matches.
+- A claim cannot skip a stage, and Approved or Rejected claims are final.
+
+AI tools used
+- Claude (Anthropic) helped me understand the task and wrote the first version of the code, the proposal and these notes.
+  I tested the dashboard in the browser and I can explain and change any part of it.
